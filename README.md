@@ -1,4 +1,4 @@
-# Kamera Parti (deneme)
+# Kadraja Gir (deneme)
 
 Telefon kamerasıyla oynanan parti oyunları.
 
